@@ -212,6 +212,9 @@ flowchart LR
 
 </details>
 
+> [!NOTE]
+> **Currently building: [Virtual Try-On](https://github.com/YousufS09/VirtualTryOn)** - try on jewellery and clothes live on a person through the camera. Code coming soon.
+
 ## Journey
 
 <div align="center">
