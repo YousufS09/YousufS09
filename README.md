@@ -105,6 +105,14 @@ React.js frontends, Node.js and Python backends, PostgreSQL data layers, LLM age
 </picture>
 </a>
 
+<a href="https://github.com/YousufS09/ConversationalVoiceAI">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/project-voice-ai.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/project-voice-ai-light.svg" />
+  <img width="100%" alt="Conversational Voice AI: speak in the browser, Vosk transcribes locally, a Groq-hosted LLM replies, and Piper reads the answer aloud" src="./assets/project-voice-ai.svg" />
+</picture>
+</a>
+
 <table>
   <tr>
     <td width="50%">
@@ -131,6 +139,7 @@ React.js frontends, Node.js and Python backends, PostgreSQL data layers, LLM age
 <br>
 
 [![Code Review AI Agent](https://img.shields.io/badge/Code_Review_AI_Agent-View_repo-8250DF?style=flat-square&logo=github)](https://github.com/YousufS09/code-review-ai-agent)
+[![Conversational Voice AI](https://img.shields.io/badge/Conversational_Voice_AI-View_repo-BF3989?style=flat-square&logo=github)](https://github.com/YousufS09/ConversationalVoiceAI)
 [![Resume Intelligence Frontend](https://img.shields.io/badge/Resume_Intelligence-Frontend-0969DA?style=flat-square&logo=github)](https://github.com/YousufS09/resume_parser_fe)
 [![Resume Intelligence Backend](https://img.shields.io/badge/Resume_Intelligence-Backend-0969DA?style=flat-square&logo=github)](https://github.com/YousufS09/Resume_parser_service)
 [![Inventory Management System](https://img.shields.io/badge/Inventory_Management-View_repo-1A7F37?style=flat-square&logo=github)](https://github.com/YousufS09/InventoryManagementSystem)
@@ -143,14 +152,33 @@ React.js frontends, Node.js and Python backends, PostgreSQL data layers, LLM age
 
 ```mermaid
 flowchart LR
-    A[Pull request opened] -->|Signed webhook| B[Express API]
-    B --> C{Verify signature<br/>validate + rate limit}
-    C --> D[Review orchestrator]
-    D --> E[GitHub service<br/>fetch changed files]
-    E --> F[AI service<br/>Llama 3.3 70B via Groq]
+    A[Pull request opened] -->|Signed webhook| B[Express API<br/>TypeScript]
+    B --> C{Verify signature}
+    C -->|202 Accepted| Q[(pg-boss job queue<br/>PostgreSQL)]
+    Q --> W[Worker<br/>retries with backoff]
+    W --> E[GitHub service<br/>fetch PR + changed files]
+    E --> S[Skip stale / draft / closed<br/>filter generated files, size budget]
+    S --> F[AI service<br/>Llama 3.3 70B via Groq]
     F --> G[Structured findings]
-    G --> H[(PostgreSQL + Prisma)]
-    G -->|Post or update review| A
+    G --> H[(Review jobs in Prisma)]
+    G -->|Summary comment + batched inline review| A
+```
+
+</details>
+
+<details>
+<summary><strong>Under the hood: the Conversational Voice AI loop</strong></summary>
+<br>
+
+```mermaid
+flowchart LR
+    A[Browser mic<br/>React + TypeScript] -->|16 kHz PCM over WebSocket| B[FastAPI /ws]
+    B --> C[Vosk<br/>local speech-to-text]
+    C -->|Final transcript| D["POST /process"]
+    D --> E[Groq-hosted LLM]
+    E --> F["POST /tts"]
+    F --> G[Piper<br/>local text-to-speech]
+    G -->|WAV, sentence by sentence| A
 ```
 
 </details>
@@ -169,6 +197,18 @@ flowchart LR
     E --> F
     F --> G[Recruiter dashboard]
 ```
+
+</details>
+
+<details>
+<summary><strong>More AI projects: security and trust &amp; safety</strong></summary>
+<br>
+
+| Project | What it does | Stack |
+|---|---|---|
+| [AI Cybersecurity Intelligence Platform](https://github.com/YousufS09/AICybersecurityIntelligencePlatform) | Detects and scores threats from text input, with confidence scores and risk-aware explanations in a dashboard | Python, JavaScript, Groq |
+| [Multimodal Cybersecurity Assistant](https://github.com/YousufS09/MultimodalCybersecurityConversationalAssistant) | Conversational assistant that analyses logs, URLs, files, screenshots and threat indicators | FastAPI, React, Groq |
+| [Toxic Comment and Bot Detection](https://github.com/YousufS09/ToxicCommentandBotDetection) | Content moderation platform that flags toxic comments and bot-like accounts with a combined risk score | FastAPI, React |
 
 </details>
 
