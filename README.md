@@ -15,7 +15,7 @@
 
 <br>
 
-**Associate GenAI Engineer at Kaaylabs** - shipping features end to end on a production multi-tenant AI platform.<br>
+**Former Associate GenAI Engineer at Kaaylabs** - shipped features end to end on a production multi-tenant AI platform. Open to GenAI Engineer and Full-Stack Developer roles.<br>
 React.js frontends, Node.js and Python backends, PostgreSQL data layers, LLM agents and real-time streaming.
 
 ![Experience](https://img.shields.io/badge/Production_features-4%2B_shipped-1A7F37?style=flat-square)
@@ -40,16 +40,16 @@ React.js frontends, Node.js and Python backends, PostgreSQL data layers, LLM age
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/experience.svg" />
   <source media="(prefers-color-scheme: light)" srcset="./assets/experience-light.svg" />
-  <img width="100%" alt="Kaaylabs, Chennai: AI/ML Intern (Mar - Jun 2026), then Associate GenAI Engineer (Jul 2026 - present), working on Nexus AI and NexiTrip" src="./assets/experience.svg" />
+  <img width="100%" alt="Kaaylabs, Chennai: AI/ML Intern (Mar - Jun 2026), then Associate GenAI Engineer (Jul 2026 - Nov 2026), working on Nexus AI and NexiTrip" src="./assets/experience.svg" />
 </picture>
 
 </div>
 
 <details>
-<summary><strong>What I own at Kaaylabs</strong></summary>
+<summary><strong>What I built at Kaaylabs</strong></summary>
 <br>
 
-**Associate GenAI Engineer** · Jul 2026 - present
+**Associate GenAI Engineer** · Jul 2026 - Nov 2026
 
 - **Nexus AI - multi-tenant AI chatbot platform.** Built the AI Agents module from scratch: 5 agent templates and 2 execution workflows, including conversational hiring and agent configuration.
 - **Real-time streaming.** Streamed AI-generated responses to the UI, cutting time to first visible output from 1-2 seconds to milliseconds.
