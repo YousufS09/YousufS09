@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="440" height="310" viewBox="0 0 440 310" role="img" aria-label="Virtual Try-On Mirror: a research proof of concept that overlays clothing on a live camera feed using on-device pose tracking.">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#f6f8fa"/></linearGradient>
+    <clipPath id="cp"><rect x="0.5" y="0.5" width="439" height="309" rx="14"/></clipPath>
+  </defs>
+  <g clip-path="url(#cp)" font-family="'Segoe UI',Inter,Helvetica,Arial,sans-serif">
+    <rect width="440" height="310" fill="url(#bg)"/>
+    <rect width="440" height="4" fill="#0969da"/>
+    <text x="32" y="50" font-size="18" font-weight="700" fill="#1f2328">Virtual Try-On Mirror</text>
+    <rect x="318" y="30" width="98" height="22" rx="11" fill="none" stroke="#0969da"/>
+    <text x="367" y="45" text-anchor="middle" font-size="11" font-weight="700" letter-spacing="1" fill="#0969da">PROOF OF CONCEPT</text>
+    <text x="32" y="78" font-size="13.5" fill="#57606a">Clothing overlaid on a live camera feed,</text>
+    <text x="32" y="98" font-size="13.5" fill="#57606a">tracked on-device with MediaPipe pose.</text>
+    <g fill="#0969da" opacity=".9">
+      <circle cx="220" cy="150" r="5"/><circle cx="190" cy="168" r="4"/><circle cx="250" cy="168" r="4"/>
+      <circle cx="176" cy="210" r="4"/><circle cx="264" cy="210" r="4"/><circle cx="206" cy="210" r="4"/><circle cx="234" cy="210" r="4"/>
+      <circle cx="206" cy="262" r="4"/><circle cx="234" cy="262" r="4"/>
+    </g>
+    <path d="M190 168 L250 168 L264 210 L234 262 L206 262 L176 210 Z" fill="#0969da" fill-opacity=".18" stroke="#0969da" stroke-width="1.5"/>
+    <path d="M190 168 L176 210 M250 168 L264 210 M220 150 L220 168" stroke="#0969da" stroke-width="1.5" fill="none"/>
+    <g font-size="11" font-weight="600" fill="#57606a">
+      <rect x="32" y="270" width="78" height="22" rx="11" fill="none" stroke="#0969da" opacity=".6"/><text x="71" y="285" text-anchor="middle" fill="#0969da">MediaPipe</text>
+      <rect x="118" y="270" width="72" height="22" rx="11" fill="none" stroke="#0969da" opacity=".6"/><text x="154" y="285" text-anchor="middle" fill="#0969da">Three.js</text>
+      <rect x="198" y="270" width="64" height="22" rx="11" fill="none" stroke="#0969da" opacity=".6"/><text x="230" y="285" text-anchor="middle" fill="#0969da">Python</text>
+    </g>
+    <text x="406" y="285" text-anchor="end" font-size="11" fill="#57606a">research PoC</text>
+  </g>
+</svg>

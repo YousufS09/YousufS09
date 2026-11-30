@@ -105,6 +105,14 @@ React.js frontends, Node.js and Python backends, PostgreSQL data layers, LLM age
 </picture>
 </a>
 
+<a href="https://github.com/YousufS09/VirtualTryOnMirror">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/project-virtual-tryon.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/project-virtual-tryon-light.svg" />
+  <img width="100%" alt="Virtual Try-On Mirror: a research proof of concept that overlays clothing on a live camera feed using on-device pose tracking" src="./assets/project-virtual-tryon.svg" />
+</picture>
+</a>
+
 <a href="https://github.com/YousufS09/ConversationalVoiceAI">
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/project-voice-ai.svg" />
@@ -212,9 +220,6 @@ flowchart LR
 | [Toxic Comment and Bot Detection](https://github.com/YousufS09/ToxicCommentandBotDetection) | Content moderation platform that flags toxic comments and bot-like accounts with a combined risk score | FastAPI, React |
 
 </details>
-
-> [!NOTE]
-> **Currently building: [Virtual Try-On Mirror](https://github.com/YousufS09/VirtualTryOnMirror)** - a research PoC that overlays clothing on a live camera feed using on-device pose tracking (MediaPipe) and Three.js. Measurements are estimates; the project is in proof-of-concept stage.
 
 ## Journey
 
