@@ -228,7 +228,7 @@ flowchart LR
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/journey.svg" />
   <source media="(prefers-color-scheme: light)" srcset="./assets/journey-light.svg" />
-  <img width="100%" alt="Journey: 2026 AI/ML Intern and Associate GenAI Engineer at Kaaylabs, next: building the next wave of AI products" src="./assets/journey.svg" />
+  <img width="100%" alt="Journey: March 2026 AI/ML Intern at Kaaylabs, July to November 2026 Associate GenAI Engineer at Kaaylabs, now open to GenAI Engineer and Full-Stack roles" src="./assets/journey.svg" />
 </picture>
 
 </div>
