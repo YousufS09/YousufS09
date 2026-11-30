@@ -268,6 +268,7 @@ flowchart LR
 ![LLMs](https://img.shields.io/badge/LLMs-8250DF?style=for-the-badge&logo=openai&logoColor=white)
 ![RAG](https://img.shields.io/badge/RAG-0969DA?style=for-the-badge&logo=semanticweb&logoColor=white)
 ![AI Agents](https://img.shields.io/badge/AI_Agents-1A7F37?style=for-the-badge&logo=probot&logoColor=white)
+![Agentic AI](https://img.shields.io/badge/Agentic_AI-0E8A7E?style=for-the-badge&logoColor=white)
 ![Streaming](https://img.shields.io/badge/Real--time_Streaming-DB61A2?style=for-the-badge&logoColor=white)
 ![Prompt Engineering](https://img.shields.io/badge/Prompt_Engineering-A371F7?style=for-the-badge&logoColor=white)
 ![Groq](https://img.shields.io/badge/Groq_API-F55036?style=for-the-badge&logoColor=white)
