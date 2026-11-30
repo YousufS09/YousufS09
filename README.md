@@ -259,7 +259,7 @@ flowchart LR
     <td align="center" valign="top"><sub><strong>BACKEND</strong></sub><br><br><img src="https://skillicons.dev/icons?i=nodejs,express,fastapi" alt="Node.js, Express, FastAPI" /></td>
   </tr>
   <tr>
-    <td align="center" valign="top"><sub><strong>DATA</strong></sub><br><br><img src="https://skillicons.dev/icons?i=postgres,mysql,mongodb,prisma" alt="PostgreSQL, MySQL, MongoDB, Prisma" /></td>
+    <td align="center" valign="top"><sub><strong>DATA</strong></sub><br><br><img src="https://skillicons.dev/icons?i=postgres,mysql,prisma" alt="PostgreSQL, MySQL, Prisma" /></td>
     <td align="center" valign="top"><sub><strong>CLOUD &amp; TOOLS</strong></sub><br><br><img src="https://skillicons.dev/icons?i=aws,git,github,vscode" alt="AWS, Git, GitHub, VS Code" /></td>
     <td align="center" valign="top"><sub><strong>VECTOR DB</strong></sub><br><br><img src="https://img.shields.io/badge/Pinecone-000000?style=for-the-badge&logo=pinecone&logoColor=white" alt="Pinecone" /></td>
   </tr>
