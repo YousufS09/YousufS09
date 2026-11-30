@@ -143,6 +143,7 @@ React.js frontends, Node.js and Python backends, PostgreSQL data layers, LLM age
 [![Resume Intelligence Frontend](https://img.shields.io/badge/Resume_Intelligence-Frontend-0969DA?style=flat-square&logo=github)](https://github.com/YousufS09/resume_parser_fe)
 [![Resume Intelligence Backend](https://img.shields.io/badge/Resume_Intelligence-Backend-0969DA?style=flat-square&logo=github)](https://github.com/YousufS09/Resume_parser_service)
 [![Inventory Management System](https://img.shields.io/badge/Inventory_Management-View_repo-1A7F37?style=flat-square&logo=github)](https://github.com/YousufS09/InventoryManagementSystem)
+[![Virtual Try-On Mirror](https://img.shields.io/badge/Virtual_Try--On_Mirror-View_repo-0969DA?style=flat-square&logo=github)](https://github.com/YousufS09/VirtualTryOnMirror)
 
 </div>
 
@@ -213,7 +214,7 @@ flowchart LR
 </details>
 
 > [!NOTE]
-> **Currently building: [Virtual Try-On](https://github.com/YousufS09/VirtualTryOn)** - try on jewellery and clothes live on a person through the camera. Code coming soon.
+> **Currently building: [Virtual Try-On Mirror](https://github.com/YousufS09/VirtualTryOnMirror)** - a research PoC that overlays clothing on a live camera feed using on-device pose tracking (MediaPipe) and Three.js. Measurements are estimates; the project is in proof-of-concept stage.
 
 ## Journey
 
