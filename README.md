@@ -283,11 +283,11 @@ flowchart LR
 <br>
 
 <!--START_SECTION:activity-->
-1. 🎉 Merged PR [#5](https://github.com/YousufS09/code-review-ai-agent/pull/5) in [YousufS09/code-review-ai-agent](https://github.com/YousufS09/code-review-ai-agent)
-2. 💪 Opened PR [#5](https://github.com/YousufS09/code-review-ai-agent/pull/5) in [YousufS09/code-review-ai-agent](https://github.com/YousufS09/code-review-ai-agent)
-3. ❌ Closed PR [#3](https://github.com/YousufS09/code-review-ai-agent/pull/3) in [YousufS09/code-review-ai-agent](https://github.com/YousufS09/code-review-ai-agent)
-4. 🎉 Merged PR [#4](https://github.com/YousufS09/code-review-ai-agent/pull/4) in [YousufS09/code-review-ai-agent](https://github.com/YousufS09/code-review-ai-agent)
-5. 💪 Opened PR [#4](https://github.com/YousufS09/code-review-ai-agent/pull/4) in [YousufS09/code-review-ai-agent](https://github.com/YousufS09/code-review-ai-agent)
+1. 🎉 Merged PR [#1](https://github.com/YousufS09/E-CommerceApplication/pull/1) in [YousufS09/E-CommerceApplication](https://github.com/YousufS09/E-CommerceApplication)
+2. 💪 Opened PR [#1](https://github.com/YousufS09/E-CommerceApplication/pull/1) in [YousufS09/E-CommerceApplication](https://github.com/YousufS09/E-CommerceApplication)
+3. 🎉 Merged PR [#5](https://github.com/YousufS09/code-review-ai-agent/pull/5) in [YousufS09/code-review-ai-agent](https://github.com/YousufS09/code-review-ai-agent)
+4. 💪 Opened PR [#5](https://github.com/YousufS09/code-review-ai-agent/pull/5) in [YousufS09/code-review-ai-agent](https://github.com/YousufS09/code-review-ai-agent)
+5. ❌ Closed PR [#3](https://github.com/YousufS09/code-review-ai-agent/pull/3) in [YousufS09/code-review-ai-agent](https://github.com/YousufS09/code-review-ai-agent)
 <!--END_SECTION:activity-->
 
 </details>
